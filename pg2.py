@@ -15,3 +15,10 @@
 # s="abc" print(s)
 # s="abc" ; print(s)
 
+x=True
+print(x)
+print(type(x))
+x=False
+print(x)
+print(20==20)
+print(20==30)
